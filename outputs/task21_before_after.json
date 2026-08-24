@@ -1,0 +1,38 @@
+{
+  "task": "Task 21 - Cost Optimization & FinOps",
+  "benchmark": {
+    "candidates": 100,
+    "jobs": 1167,
+    "top_k": 10
+  },
+  "baseline": {
+    "generation_seconds": 31.71597250000923,
+    "average_latency_ms": 317.1597250000923,
+    "cost_per_shortlist": 4.404996180556837e-06,
+    "cost_per_1000_shortlists": 0.004404996180556837
+  },
+  "optimized": {
+    "generation_seconds": 7.463724200002616,
+    "average_latency_ms": 74.63724200002616,
+    "cost_per_shortlist": 1.0366283611114744e-06,
+    "cost_per_1000_shortlists": 0.0010366283611114744
+  },
+  "cache": {
+    "preparation_seconds": 2.1019533000071533,
+    "resume_entries": 2484,
+    "job_entries": 1167
+  },
+  "comparison": {
+    "shortlist_cost_reduction_percent": 76.4669861534265,
+    "latency_reduction_percent": 76.4669861534265,
+    "optimized_cost_per_1000_including_cache": 0.0013285663194458014,
+    "net_cost_reduction_including_cache_percent": 69.83955797033502
+  },
+  "quality": {
+    "ranking_match_rate": 1.0,
+    "identical_rankings": 100,
+    "maximum_score_difference": 0.0,
+    "quality_preserved": true
+  },
+  "status": "PASS"
+}

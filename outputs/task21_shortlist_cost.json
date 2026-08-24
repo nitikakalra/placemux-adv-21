@@ -1,0 +1,22 @@
+{
+  "task": "Task 21 - Cost Optimization & FinOps",
+  "shortlist": {
+    "candidates_processed": 100,
+    "jobs_available": 1167,
+    "top_k": 10,
+    "shortlists_generated": 100,
+    "generation_seconds": 7.77921680000145,
+    "average_latency_ms": 77.7921680000145,
+    "cost_per_shortlist": 1.080446777777979e-06,
+    "cost_per_1000_shortlists": 0.001080446777777979
+  },
+  "cache": {
+    "resume_entries": 2484,
+    "job_entries": 1167,
+    "preparation_seconds": 2.2007648999860976
+  },
+  "validation": {
+    "top_k_valid": true
+  },
+  "status": "PASS"
+}

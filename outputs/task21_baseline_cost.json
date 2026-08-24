@@ -1,0 +1,22 @@
+{
+  "task": "Task 21 - Cost Optimization & FinOps",
+  "dataset": {
+    "resume_records": 2484,
+    "job_records": 1167
+  },
+  "baseline": {
+    "records_processed": 1000,
+    "inference_seconds": 0.8974778999981936,
+    "avg_latency_ms": 0.8974778999981936,
+    "cost_per_inference": 1.2464970833308244e-08,
+    "cost_per_1000_inferences": 1.2464970833308243e-05,
+    "inference_cost": 1.2464970833308243e-05,
+    "training_seconds": 1.7880597000184935,
+    "training_cost": 2.4834162500256855e-05,
+    "total_measured_cost": 3.72991333335651e-05
+  },
+  "cost_assumptions": {
+    "cpu_cost_per_hour_usd": 0.05,
+    "measurement_method": "Local CPU wall-clock runtime"
+  }
+}
